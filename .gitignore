@@ -1,0 +1,19 @@
+## .NET
+bin/
+obj/
+*.user
+.vs/
+.vscode/
+*.suo
+
+## Staging y logs (nunca en control de versiones)
+staging/
+logs/
+
+## Secretos de desarrollo — usar User Secrets o variables de entorno
+appsettings.*.local.json
+secrets.json
+
+## IDE
+.idea/
+*.DS_Store
